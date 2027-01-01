@@ -103,4 +103,4 @@ Sim, executa apenas 12 pedidos HTTP GET de leitura em rotas padrão.
 
 Distribuído sob a Licença MIT. Consulte [LICENSE](LICENSE).
 
-© 2026 TAVARDT.
+© 2027 TAVARDT.
